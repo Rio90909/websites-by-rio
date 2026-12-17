@@ -173,6 +173,10 @@
 
   /* ---------- work cards ---------- */
   .work-grid{display:grid;grid-template-columns:1fr;gap:18px}
+  .wcard.featured{grid-column:1/-1}
+  .wcard.featured .art{aspect-ratio:21/9}
+  .wcard.featured h3{font-size:clamp(24px,4vw,34px)}
+  @media(max-width:640px){.wcard.featured .art{aspect-ratio:16/10}}
   @media(min-width:760px){.work-grid{grid-template-columns:repeat(3,1fr)}}
   .wcard{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--panel-border);
     background:var(--panel);display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
@@ -378,9 +382,21 @@
   <section id="work">
     <span class="kicker reveal">01 — Work</span>
     <div class="sec-head reveal"><h2>My Work</h2><div class="rule"></div></div>
-    <p class="sec-sub reveal">Open them and look around — five ready-to-fill templates showing exactly what you get, plus the app I built for my own hobby.</p>
+    <p class="sec-sub reveal">Open them and look around — a live Shopify store, five ready-to-fill templates showing exactly what you get, plus the app I built for my own hobby.</p>
 
     <div class="work-grid">
+      <article class="wcard featured reveal">
+        <div class="art art-c">
+          <span class="badge blue">Live Shopify Store</span>
+          <img src="https://selayra.online/cdn/shop/files/browser-download-20261214T115751.923473873Z-1-Products_arranged_on_black_plinths_d87d2cf1.jpg?v=1797249680&width=1600" alt="SELAYRA live Shopify store banner">
+        </div>
+        <div class="body">
+          <h3>SELAYRA — Live Shopify Store</h3>
+          <p>A complete Shopify store designed by Rio Labs — clean product pages, cart, wishlist, search and fast mobile shopping. Open it and see the real store working.</p>
+          <a class="visit" href="https://selayra.online" target="_blank" rel="noopener">Visit live store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        </div>
+      </article>
+
       <article class="wcard reveal">
         <div class="art art-a">
           <span class="badge blue">Template</span>
